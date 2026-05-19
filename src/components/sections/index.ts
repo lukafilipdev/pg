@@ -1,0 +1,9 @@
+export { Hero } from "./Hero";
+export { Manifesto } from "./Manifesto";
+export { Services } from "./Services";
+export { Works } from "./Works";
+export { NumbersBand } from "./NumbersBand";
+export { Numbers } from "./Numbers";
+export { Process } from "./Process";
+export { Digital } from "./Digital";
+export { Contact } from "./Contact";
